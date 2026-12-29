@@ -15,7 +15,7 @@ next_id = 1
 
 @app.get("/")
 def root():
-    return {"message": "Hello from the Jenkins Demo API!asasas"}
+    return {"message": "Hello from the Jenkins Demo API!"}
 
 @app.get("/health")
 def health():
